@@ -1,0 +1,37 @@
+Section: Part 1
+    With 5 threads:
+        This is philosopher 0
+        This is philosopher 1
+        This is philosopher 3
+        This is philosopher 2
+        This is philosopher 4
+        5 threads have completed successfully
+    With 20 threads:
+        This is philosopher 0
+        This is philosopher 1
+        This is philosopher 4
+        This is philosopher 3
+        This is philosopher 2
+        This is philosopher 5
+        This is philosopher 6
+        This is philosopher 12
+        This is philosopher 8
+        This is philosopher 9
+        This is philosopher 10
+        This is philosopher 11
+        This is philosopher 7
+        This is philosopher 13
+        This is philosopher 14
+        This is philosopher 16
+        This is philosopher 17
+        This is philosopher 18
+        This is philosopher 19
+        This is philosopher 15
+        20 threads have completed successfully
+
+    I used pthread_join on an array of thread identifiers I created to cause the main
+    thread to wait on all the created threads to return.
+    I used a loop to run through all identifiers and call join.
+
+Section: Part 2
+
